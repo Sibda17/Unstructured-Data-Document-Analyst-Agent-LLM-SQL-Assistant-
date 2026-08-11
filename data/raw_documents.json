@@ -1,0 +1,27 @@
+[
+  {
+    "doc_id": "DOC-001",
+    "text": "Customer reported that the enterprise software subscription auto-renewed for $450 on 2026-07-01 without notice. Severity is high. Sentiment was very angry (-0.85). Category: Billing.",
+    "timestamp": "2026-07-01"
+  },
+  {
+    "doc_id": "DOC-002",
+    "text": "User inquired about updating profile pictures on mobile app. Minor UI request, low severity. Neutral tone (0.10). Category: Technical Support.",
+    "timestamp": "2026-07-03"
+  },
+  {
+    "doc_id": "DOC-003",
+    "text": "Critical payment gateway failure during checkout! Customer lost a $1200 sale. Extreme dissatisfaction (-0.95). Category: Outage.",
+    "timestamp": "2026-07-05"
+  },
+  {
+    "doc_id": "DOC-004",
+    "text": "Loved the new analytics dashboard design! Smooth transition and great performance. High praise (+0.90). Category: Product Feedback.",
+    "timestamp": "2026-07-06"
+  },
+  {
+    "doc_id": "DOC-005",
+    "text": "Billing error: Overcharged $150 on monthly tier. Moderate issue, severity medium. Frustrated (-0.60). Category: Billing.",
+    "timestamp": "2026-07-10"
+  }
+]
