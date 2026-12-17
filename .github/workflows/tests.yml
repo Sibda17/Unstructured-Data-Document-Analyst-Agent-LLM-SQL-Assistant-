@@ -5,6 +5,7 @@ on:
     branches: [main, commercial-ready]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 jobs:
   test:
@@ -21,11 +22,20 @@ jobs:
         run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
       - name: Run offline test suite
         run: python -m unittest discover -s tests -v
+      - name: Optional live Gemini smoke test
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "GEMINI_API_KEY secret not configured; live Gemini test skipped."
+          else
+            RUN_GEMINI_INTEGRATION=1 python -m unittest discover -s tests -p "test_gemini_live.py" -v
+          fi
       - name: Build and validate Agensi ZIP
         run: python scripts/build_agensi_zip.py
       - name: Upload skill package
         if: matrix.python-version == '3.12'
         uses: actions/upload-artifact@v4
         with:
-          name: document-analyst-agent-agensi
-          path: dist/document-analyst-agent.zip
+          name: support-ticket-document-analyst-agensi
+          path: dist/support-ticket-document-analyst.zip
