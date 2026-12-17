@@ -78,7 +78,7 @@ class DatabaseManager:
         try:
             conn.set_authorizer(self._read_only_authorizer)
             return pd.read_sql_query(query, conn)
-        except sqlite3.Error as exc:
+        except (sqlite3.Error, pd.errors.DatabaseError) as exc:
             raise ValueError(f"Query rejected or failed: {exc}") from exc
         finally:
             conn.close()
