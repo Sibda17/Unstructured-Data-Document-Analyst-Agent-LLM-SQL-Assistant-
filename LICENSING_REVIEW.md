@@ -1,14 +1,21 @@
 # Licensing and publication review
 
-## Current position
-The repository currently has no declared open-source licence. The repository owner retains copyright by default. Public visibility on GitHub does not, by itself, grant others permission to copy, modify, redistribute, sublicense, or commercially reuse the code.
+## Repository status
+No LICENSE file is present. The project has not declared an open-source licence. Under ordinary copyright rules, public visibility on GitHub does not by itself grant permission to copy, modify, redistribute, sublicense or commercially reuse the source code. The repository owner retains copyright by default.
 
-## Before marketplace publication
-1. Confirm that you own or have permission to commercially distribute every source file, notebook, sample dataset, image, and other asset in this repository.
-2. Check dependencies and any copied snippets for their licence obligations. The Python dependencies are separately distributed under their own licences; keep the dependency list and comply with notices.
-3. Decide whether the Agensi upload is intended to be licensed to Agensi and buyers under Agensi's seller terms. Read the current terms and confirm the rights granted to the platform and customers.
-4. Choose an explicit repository licence only if you want to grant public reuse rights. Do not add MIT, Apache-2.0, GPL, or another licence by default.
-5. If you want to retain proprietary ownership, keep the repository without an open-source licence and obtain written clarity from Agensi about the marketplace licence granted to buyers and platform rights before uploading.
+## Agensi-specific terms reviewed
+Agensi's current Terms of Service (last updated December 3, 2026) say creators retain ownership of their skills. By listing, the creator grants Agensi a non-exclusive, worldwide licence to display, distribute and deliver the skill through the platform and connected agents. Buyers receive a permanent, personal, non-transferable licence to use an acquired skill through their agent; they may not copy, export, redistribute, resell, sublicense or share the skill or its contents.
 
-## Suggested default pending owner's decision
-Do not add a licence file yet. Treat the source as all-rights-reserved pending a deliberate choice. This is a practical publication checklist, not legal advice.
+This marketplace licence is separate from an open-source licence for the GitHub repository. Uploading the skill does not require adding an MIT, Apache, GPL or other public repository licence.
+
+## Before publishing
+1. Confirm that you own or have permission to commercially distribute all code, text, sample data and assets. The sample tickets in the repository should be confirmed as synthetic or cleared for redistribution.
+2. Review third-party code snippets and dependency notices. Keep dependencies and their licence obligations separate from your own skill licence.
+3. Ensure the Agensi ZIP contains only material you intend Agensi to distribute under its marketplace terms.
+4. Do not add a public open-source licence unless you intentionally want to grant the public those rights.
+5. Keep a dated copy of the Agensi terms accepted at submission and the submitted ZIP/version.
+
+## Recommendation
+Keep the GitHub repository without an open-source licence for now, and treat the source as all-rights-reserved. The marketplace skill can still be listed under Agensi's creator terms. If you later want the GitHub code itself to be reusable by others, choose a licence deliberately after considering whether you want commercial reuse, modification and redistribution to be allowed.
+
+This is a practical publication checklist, not legal advice.

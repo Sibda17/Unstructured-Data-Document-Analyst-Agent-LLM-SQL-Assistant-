@@ -1,7 +1,7 @@
 """Opt-in live Gemini smoke test.
 
 Run only when you have explicitly configured GEMINI_API_KEY:
-RUN_GEMINI_INTEGRATION=1 python -m unittest tests.test_gemini_live -v
+RUN_GEMINI_INTEGRATION=1 python -m unittest discover -s tests -p "test_gemini_live.py" -v
 """
 import os
 import unittest
