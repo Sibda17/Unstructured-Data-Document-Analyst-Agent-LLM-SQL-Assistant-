@@ -1,44 +1,41 @@
 # Agensi marketplace listing — submission draft
 
 ## Name
-Support Ticket & Document Analyst
+Support Ticket Triage Analyst
 
 ## Summary
-Turn support tickets and business documents into structured insights, trend summaries and clear reports.
+Triage support tickets, spot urgent customer issues and reveal the complaint themes your team should address first.
 
 ## Description
-Make sense of customer-support tickets, product feedback and operational notes without manually reading every record. Support Ticket & Document Analyst reviews accessible text, CSV and JSON documents, extracts consistent categories, severity, sentiment and key amounts, then highlights recurring complaints and emerging issues.
+Stop manually sorting every support message. Upload a readable support-ticket export and get a clear view of the issues customers report, the cases that may need urgent attention, and the recurring problems affecting customer experience.
 
-### What it does
-- Classifies support issues into consistent categories.
-- Estimates severity and sentiment, with evidence from the source text.
-- Finds recurring complaint themes and high-priority issues.
-- Summarizes trends by category, severity and time period.
-- Produces clear tables and charts when the connected agent supports them.
-- Reports missing, unreadable and excluded records instead of hiding gaps.
+### What buyers get
+- **Consistent ticket categories:** See whether customers are contacting you about billing, account access, technical issues, outages, delivery, refunds or product feedback.
+- **Severity and urgency flags:** Identify cases that may need prompt human review, with the ticket evidence behind each flag.
+- **Customer sentiment:** Understand where feedback is positive, neutral or negative.
+- **Recurring complaint themes:** Find repeated issues and product pain points across the ticket set.
+- **A practical triage report:** Get priority tickets, category breakdowns, supporting examples and recommended review order.
 
 ### Example use cases
-- Analyze a customer-support ticket export.
-- Find the most common reasons customers contact support.
-- Identify high-severity issues with negative sentiment.
-- Summarize product feedback and recurring feature requests.
-- Prepare an operations or support-team briefing from text records.
+- Prioritize a backlog of customer support tickets.
+- Find urgent account, payment or outage complaints.
+- Understand the most common reasons customers contact support.
+- Prepare a concise weekly support-team review.
 
 ### Requirements
-A connected Agensi agent and readable text, CSV or JSON files. PDF and scanned-image files should be exported to text or CSV before use. No separate Gemini API key, installation or external account is required by this marketplace skill.
+A connected Agensi agent and readable CSV, JSON, TXT or Markdown support-ticket data. A CSV should include a ticket ID and message/description field where possible. PDFs and scanned images should be exported to readable text or CSV first. No separate Gemini API key or installation is required for this marketplace skill.
 
 ### Limitations
-Classifications and sentiment are model estimates, not verified facts. The skill does not promise a persistent database or a hosted dashboard. The agent reports only the records and files it can actually access.
+Severity, urgency and sentiment are model-assisted estimates and should be checked by a human before action. This skill analyzes ticket data; it does not update a ticketing platform or provide persistent database storage or a hosted dashboard.
 
 ## Tags
-document-analysis, customer-support, sentiment-analysis, data-analysis, business-intelligence, support-tickets, feedback-analysis, reporting
+customer-support, support-ticket-triage, ticket-classification, sentiment-analysis, customer-feedback, issue-prioritization, complaint-analysis, support-operations
 
 ## Pricing recommendation
-**Recommended launch price: US$5 one-time.** This is the minimum level that permits card or balance payment under Agensi's published pricing rules. The creator receives 70% of the net sale price (excluding applicable taxes). No subscription is recommended for this first release. If the creator's priority is adoption and feedback rather than revenue, a free launch is also available and does not require payout setup. A later change from free to paid means existing free users must buy to continue using the skill.
+Recommended launch price: US$5 one-time. A free launch is an alternative if the priority is adoption and feedback rather than revenue. Confirm the current marketplace payout requirements before choosing a paid listing.
 
-## Listing checklist
+## Submission checklist
 - Upload the ZIP built by scripts/build_agensi_zip.py.
-- Confirm the listing name is available and not confusingly similar to an existing listing.
-- Set the price to US$5 one-time (or Free for a feedback-first launch).
-- No Agensi tools are currently required by this skill; do not add unrelated tools merely for ranking.
-- Add no website or GitHub links to buyer-facing listing text.
+- Confirm the listing name is available in Creator Studio.
+- Use the buyer-focused summary and features above.
+- Do not include website or GitHub links in buyer-facing listing text.
