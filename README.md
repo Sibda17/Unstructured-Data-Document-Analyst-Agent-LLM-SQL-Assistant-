@@ -5,15 +5,15 @@ A Python reference application that extracts structured information from unstruc
 ## Two deliverables
 
 1. **Standalone Python application:** uses Google Gemini for extraction and SQL generation. It requires a Gemini API key, Python 3.10+, and the dependencies in requirements.txt.
-2. **Agensi marketplace skill:** a self-contained agent workflow in the root SKILL.md. It uses the buyer's connected agent model and accessible file/data-analysis capabilities; it does not ask buyers for a Gemini API key or install the multi-file Python application.
+2. **Agensi marketplace skill:** a focused support-ticket triage workflow in the root SKILL.md, supported by category guidance, worked examples, a sample CSV and a sample report. It uses the buyer's connected agent model and accessible file/data-analysis capabilities; it does not ask buyers for a Gemini API key or install the multi-file Python application.
 
-The Agensi ZIP intentionally contains only SKILL.md. Agensi delivers skill files to the buyer's agent and runs bundled scripts in isolated temporary files, so the multi-module Python application is not bundled as a runnable marketplace dependency.
+The Agensi ZIP contains only text-based skill instructions and reference files. Agensi delivers text files to the buyer's agent and runs bundled scripts in isolated temporary files, so the multi-module Python application is not bundled as a runnable marketplace dependency.
 
 ## Standalone app quick start
 ```bash
 python -m venv .venv
 # Windows PowerShell:
-.venv\Scripts\Activate.ps1
+.venv\\Scripts\\Activate.ps1
 # macOS/Linux:
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -63,6 +63,10 @@ python scripts/build_agensi_zip.py
 - src/visualizer.py: chart selection and rendering
 - tests/: offline and optional live integration tests
 - SKILL.md: Agensi marketplace agent instructions
+- reference_categories.md: triage category and severity definitions
+- examples.md: worked input-to-output examples
+- sample_tickets.csv: clearly labelled demonstration dataset
+- sample_output.md: example buyer-facing report
 - scripts/build_agensi_zip.py: package builder and validator
 - AGENSI_LISTING.md: submission copy and pricing recommendation
 - LICENSING_REVIEW.md: rights and licence checklist

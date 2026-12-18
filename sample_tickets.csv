@@ -1,0 +1,6 @@
+ticket_id,message,created_at
+DEMO-001,"I was charged twice for the same order. Please reverse the extra payment.",2026-11-02T09:15:00Z
+DEMO-002,"I cannot log in after resetting my password. The reset link keeps saying expired.",2026-11-02T10:20:00Z
+DEMO-003,"The dashboard has been unavailable for our whole team since this morning.",2026-11-03T08:00:00Z
+DEMO-004,"It would be helpful if the app had dark mode.",2026-11-03T11:45:00Z
+DEMO-005,"Someone changed my account email and I did not request it.",2026-11-03T12:10:00Z
